@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f2ec">
+<title>BLACKFORGE Beauty — онлайн-запис у Telegram для б'юті-студій</title>
+<meta name="description" content="Клієнти записуються самі в Telegram, без переписки в Direct. Нагадування, графік майстрів, база клієнтів. Від 349 ₴ на місяць, 14 днів безкоштовно.">
+<meta property="og:title" content="BLACKFORGE Beauty — запис у Telegram без переписки">
+<meta property="og:description" content="Онлайн-запис, нагадування і база клієнтів для майстрів і студій. 14 днів безкоштовно.">
+<meta property="og:image" content="https://se1dhe.github.io/blackforge/beauty/img/og.jpg">
+<meta property="og:url" content="https://se1dhe.github.io/blackforge/beauty/">
+<link rel="canonical" href="https://se1dhe.github.io/blackforge/beauty/">
+<link rel="alternate" hreflang="uk" href="https://se1dhe.github.io/blackforge/beauty/?lang=uk">
+<link rel="alternate" hreflang="pl" href="https://se1dhe.github.io/blackforge/beauty/?lang=pl">
+<link rel="alternate" hreflang="en" href="https://se1dhe.github.io/blackforge/beauty/?lang=en">
+<link rel="icon" href="../assets/brand.png">
+<link rel="preload" href="fonts/manrope-extrabold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">Перейти до змісту</a>
+
+<header class="top">
+  <a class="logo" href="./" aria-label="BLACKFORGE Beauty">
+    <img src="../assets/brand.png" alt="" width="32" height="32">
+    <span>BLACKFORGE <b>Beauty</b></span>
+  </a>
+  <nav class="top-nav" aria-label="Розділи" data-t-aria="navLabel">
+    <a href="#how" data-t="navHow">Як це працює</a>
+    <a href="#prices" data-t="navPrices">Ціни</a>
+    <a href="#faq" data-t="navFaq">Питання</a>
+  </nav>
+  <div class="langs" role="group" aria-label="Мова">
+    <button type="button" data-lang="uk" lang="uk">UA</button>
+    <button type="button" data-lang="pl" lang="pl">PL</button>
+    <button type="button" data-lang="en" lang="en">EN</button>
+  </div>
+  <a class="btn btn-small" data-cta href="https://t.me/blackforgebeauty_bot?start=lp" target="_blank" rel="noopener" data-t="ctaShort">Спробувати</a>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="hero-copy">
+    <h1 data-t="heroTitle">Клієнти записуються самі. Ви робите манікюр, а не відповідаєте в Direct.</h1>
+    <p class="lead" data-t="heroLead">Бот вашої студії в Telegram показує вільні вікна, записує клієнта до потрібного майстра і нагадує про візит. Ви бачите день у телефоні й нічого не переписуєте в зошит.</p>
+    <div class="hero-actions">
+      <a class="btn" data-cta href="https://t.me/blackforgebeauty_bot?start=lp" target="_blank" rel="noopener" data-t="ctaMain">Спробувати 14 днів безкоштовно</a>
+      <p class="fine" data-t="ctaFine">Без картки. Запуск за 10 хвилин, просто в Telegram.</p>
+    </div>
+  </div>
+
+  <figure class="demo" aria-label="Демо: запис клієнта" data-t-aria="demoLabel">
+    <div class="phone">
+      <div class="chat-head">
+        <img src="img/master-olena.jpg" alt="" width="36" height="36">
+        <div><strong>Olena Nails</strong><small data-t="demoBot">бот студії</small></div>
+      </div>
+      <div class="chat" id="chat" aria-live="polite"></div>
+    </div>
+    <div class="ping" id="ping" hidden>
+      <span class="ping-dot" aria-hidden="true"></span>
+      <div><strong data-t="pingTitle">Новий запис</strong><span id="ping-text"></span></div>
+    </div>
+    <figcaption data-t="demoCaption">Спробуйте самі: так запис бачить ваш клієнт.</figcaption>
+  </figure>
+</section>
+
+<section class="contrast" aria-labelledby="contrast-title">
+  <h2 id="contrast-title" data-t="contrastTitle">Що зміниться в перший же тиждень</h2>
+  <div class="contrast-table" role="table">
+    <div class="row head" role="row">
+      <span role="columnheader" data-t="colNow">Зараз</span>
+      <span role="columnheader" data-t="colBot">З ботом</span>
+    </div>
+    <div class="row" role="row"><span role="cell" data-t="now1">«Є вікно на суботу?» о 23:40, і ви відповідаєте з постелі</span><span role="cell" data-t="bot1">Клієнт сам бачить вільні вікна і записується вночі, поки ви спите</span></div>
+    <div class="row" role="row"><span role="cell" data-t="now2">Клієнтка забула про запис, година пропала</span><span role="cell" data-t="bot2">Нагадування за добу і за дві години, скасування звільняє вікно для інших</span></div>
+    <div class="row" role="row"><span role="cell" data-t="now3">Графік у зошиті, телефони в нотатках</span><span role="cell" data-t="bot3">Розклад кожного майстра і картка клієнта з історією візитів</span></div>
+    <div class="row" role="row"><span role="cell" data-t="now4">Про постійних клієнтів згадуєте, коли вони вже пішли до іншої</span><span role="cell" data-t="bot4">Бот сам кличе на повторний візит, бонуси і розсилки під рукою</span></div>
+  </div>
+</section>
+
+<section id="how" class="how" aria-labelledby="how-title">
+  <h2 id="how-title" data-t="howTitle">Запуск займає один вечір. Насправді менше.</h2>
+  <ol class="steps">
+    <li>
+      <span class="step-time" data-t="step1Time">2 хвилини</span>
+      <h3 data-t="step1Title">Створіть студію</h3>
+      <p data-t="step1Text">Відкрийте наш бот, вкажіть назву, тип послуг, місто і валюту.</p>
+    </li>
+    <li>
+      <span class="step-time" data-t="step2Time">3 хвилини</span>
+      <h3 data-t="step2Title">Підключіть свого бота</h3>
+      <p data-t="step2Text">Створіть бота в @BotFather і надішліть нам його токен. Клієнти бачитимуть вашу назву, а не нашу.</p>
+    </li>
+    <li>
+      <span class="step-time" data-t="step3Time">5 хвилин</span>
+      <h3 data-t="step3Title">Додайте послуги й майстрів</h3>
+      <p data-t="step3Text">Ціни, тривалість, графік роботи. Усе в застосунку всередині Telegram, з телефона.</p>
+    </li>
+    <li>
+      <span class="step-time" data-t="step4Time">1 хвилина</span>
+      <h3 data-t="step4Title">Поставте посилання в профіль</h3>
+      <p data-t="step4Text">Посилання на бота в Instagram, на візитці чи в Google Maps. Далі клієнти записуються самі.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="work" aria-labelledby="work-title">
+  <div class="work-photos" aria-hidden="true">
+    <img src="img/gel-french.jpg" alt="" loading="lazy" width="320" height="400">
+    <img src="img/brow-lamination.jpg" alt="" loading="lazy" width="320" height="400">
+    <img src="img/lashes-volume.jpg" alt="" loading="lazy" width="320" height="400">
+  </div>
+  <div class="work-copy">
+    <h2 id="work-title" data-t="workTitle">Зроблено для манікюру, брів, вій і барберів</h2>
+    <p data-t="workLead">Не універсальна CRM, яку треба місяць налаштовувати. Тільки те, що потрібно студії, де записуються на послугу до конкретного майстра.</p>
+    <dl class="features">
+      <div><dt data-t="f1t">Вільні вікна без накладок</dt><dd data-t="f1d">Бот враховує тривалість послуги, графік і перерви майстра. Двох клієнтів на один час не буде.</dd></div>
+      <div><dt data-t="f2t">Нагадування</dt><dd data-t="f2d">За 24 години і за 2 години до візиту. Клієнт може скасувати запис в один дотик.</dd></div>
+      <div><dt data-t="f3t">Лист очікування</dt><dd data-t="f3d">Хтось скасував, і бот сам пропонує це вікно тим, хто чекав.</dd></div>
+      <div><dt data-t="f4t">База клієнтів</dt><dd data-t="f4d">Історія візитів, відгуки, бонуси, чорний список для тих, хто не приходить.</dd></div>
+      <div><dt data-t="f5t">Чотири мови</dt><dd data-t="f5d">Українська, польська, англійська та російська. Клієнт бачить бот своєю мовою.</dd></div>
+      <div><dt data-t="f6t">Без комісії за клієнтів</dt><dd data-t="f6d">Платите тільки підписку. Ми не беремо відсоток із записів і не показуємо вашим клієнтам конкурентів.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="prices" class="prices" aria-labelledby="prices-title">
+  <div class="prices-head">
+    <h2 id="prices-title" data-t="pricesTitle">Фіксована ціна, без відсотка з кожного запису</h2>
+    <div class="period" role="radiogroup" aria-label="Період оплати" data-t-aria="periodLabel">
+      <button type="button" role="radio" data-months="1" aria-checked="true" data-t="p1">Місяць</button>
+      <button type="button" role="radio" data-months="3" aria-checked="false"><span data-t="p3">3 місяці</span> <em>−10%</em></button>
+      <button type="button" role="radio" data-months="12" aria-checked="false"><span data-t="p12">Рік</span> <em>−30%</em></button>
+    </div>
+  </div>
+  <div class="plans">
+    <article class="plan" data-plan="solo">
+      <h3 data-t="planSolo">Соло</h3>
+      <p class="plan-for" data-t="planSoloFor">Для майстра, який працює сам</p>
+      <p class="price"><span class="amount"></span><span class="per"></span></p>
+      <p class="total"></p>
+      <ul>
+        <li data-t="solo1">1 майстер</li>
+        <li data-t="solo2">Онлайн-запис і нагадування</li>
+        <li data-t="solo3">Лист очікування і відгуки</li>
+      </ul>
+    </article>
+    <article class="plan plan-main" data-plan="studio">
+      <p class="plan-flag" data-t="planPopular">Найчастіше обирають студії</p>
+      <h3 data-t="planStudio">Студія</h3>
+      <p class="plan-for" data-t="planStudioFor">Для салону з командою</p>
+      <p class="price"><span class="amount"></span><span class="per"></span></p>
+      <p class="total"></p>
+      <ul>
+        <li data-t="studio1">До 6 майстрів</li>
+        <li data-t="studio2">База клієнтів і бонуси</li>
+        <li data-t="studio3">Розсилки та аналітика</li>
+      </ul>
+    </article>
+    <article class="plan" data-plan="network">
+      <h3 data-t="planNetwork">Мережа</h3>
+      <p class="plan-for" data-t="planNetworkFor">Для кількох філій</p>
+      <p class="price"><span class="amount"></span><span class="per"></span></p>
+      <p class="total"></p>
+      <ul>
+        <li data-t="net1">Майстрів без обмежень</li>
+        <li data-t="net2">Філії в одному кабінеті</li>
+        <li data-t="net3">Усе, що є в «Студії»</li>
+      </ul>
+    </article>
+  </div>
+  <p class="prices-note" data-t="pricesNote">Перші 14 днів усі можливості «Студії» безкоштовно. Оплата зірками Telegram прямо в боті або карткою через monobank з фіскальним чеком.</p>
+  <a class="btn btn-light" data-cta href="https://t.me/blackforgebeauty_bot?start=lp" target="_blank" rel="noopener" data-t="ctaMain">Спробувати 14 днів безкоштовно</a>
+</section>
+
+<section id="faq" class="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title" data-t="faqTitle">Питання, які ставлять найчастіше</h2>
+  <details><summary data-t="q1">Чи потрібен клієнтам окремий застосунок?</summary><p data-t="a1">Ні. Запис іде в Telegram, який уже є в телефоні. В Україні Telegram щотижня відкривають 92% тих, хто користується месенджерами.</p></details>
+  <details><summary data-t="q2">Я переходжу з Altegio чи DIKIDI. Що з моєю базою?</summary><p data-t="a2">Напишіть нам, і ми допоможемо перенести послуги, майстрів і клієнтів, щоб ви не вводили все вручну.</p></details>
+  <details><summary data-t="q3">Як платити за підписку?</summary><p data-t="a3">Зірками Telegram прямо в боті або карткою через monobank. Для оплати карткою ви отримуєте фіскальний чек на пошту.</p></details>
+  <details><summary data-t="q4">Що буде, якщо я не продовжу підписку?</summary><p data-t="a4">Запис для клієнтів призупиниться, але послуги, майстри й база клієнтів збережуться. Продовжите, і все запрацює знову.</p></details>
+  <details><summary data-t="q5">Хто бачить дані моїх клієнтів?</summary><p data-t="a5">Тільки ви і ваші майстри. Ми не продаємо дані й не використовуємо їх для реклами.</p></details>
+  <details><summary data-t="q6">Можна з моїм дизайном, доменом і на нашому сервері?</summary><p data-t="a6">Так, робимо окрему версію під ваш бренд для мереж і агенцій. Напишіть нам, обговоримо задачу й ціну.</p></details>
+</section>
+
+<section class="final">
+  <h2 data-t="finalTitle">Наступний клієнт може записатися вже сьогодні ввечері</h2>
+  <a class="btn" data-cta href="https://t.me/blackforgebeauty_bot?start=lp" target="_blank" rel="noopener" data-t="ctaMain">Спробувати 14 днів безкоштовно</a>
+  <p class="fine"><span data-t="contactLine">Є питання або потрібна окрема версія?</span> <a href="https://t.me/se1dhe_l2" target="_blank" rel="noopener" data-t="contactLink">Напишіть нам у Telegram</a></p>
+</section>
+
+</main>
+
+<footer class="foot">
+  <a href="../" class="foot-brand">BLACKFORGE</a>
+  <p><span data-t="footMade">Зроблено в Україні.</span> <span data-t="footPhotos">Фото в демо — ілюстрації з Pexels.</span></p>
+</footer>
+</body>
+</html>
